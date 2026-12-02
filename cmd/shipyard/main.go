@@ -32,11 +32,11 @@ import (
 
 	"github.com/0magnet/afero"
 	"github.com/0magnet/desk"
-	"github.com/0magnet/sh/v3/expand"
-	"github.com/0magnet/sh/v3/interp"
 	"github.com/0magnet/websh/shell"
 	"github.com/0magnet/websh/web"
 	winbox "github.com/0magnet/winbox-go"
+	"mvdan.cc/sh/v3/expand"
+	"mvdan.cc/sh/v3/interp"
 
 	"github.com/0magnet/shipyard/internal/wasmgc"
 )
