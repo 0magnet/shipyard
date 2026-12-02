@@ -6,8 +6,8 @@ github.com/0magnet/calvin v0.0.1-0.20261125222219-4228c77b6748 h1:dTe+iYcIKKZtAC
 github.com/0magnet/calvin v0.0.1-0.20261125222219-4228c77b6748/go.mod h1:tA4Bml06K/K3kO3d3IqSP2Uks2E3ycaBrzo4b0dzLgM=
 github.com/0magnet/coloredcobra v1.0.4-0.20261012213101-faa6bd8f94c5 h1:EitsijGOC/B/n+ziuxUBkIy9xhgVnmcDZVOW4eE1xGc=
 github.com/0magnet/coloredcobra v1.0.4-0.20261012213101-faa6bd8f94c5/go.mod h1:XOyBWsYWPuG3gboQHaOve/ubY8HaTqCGjJ+791sF5cM=
-github.com/0magnet/desk v0.0.3-0.20261130171122-1f1273fd61f2 h1:yEvs768e1ycQG55bSale6X4Bdua7oWRuSEPp4uYCzq4=
-github.com/0magnet/desk v0.0.3-0.20261130171122-1f1273fd61f2/go.mod h1:79D7AG6U8xqPBB0xgvP2FfuYUzsFp9nKlQ9Zn1V0zMQ=
+github.com/0magnet/desk v0.0.3-0.20261202000910-0cecb0a15c97 h1:euoi3E2e0cRY0c0audjFDJAm6h28CpFHQoDqb/jPamE=
+github.com/0magnet/desk v0.0.3-0.20261202000910-0cecb0a15c97/go.mod h1:79D7AG6U8xqPBB0xgvP2FfuYUzsFp9nKlQ9Zn1V0zMQ=
 github.com/0magnet/netscrape v0.0.1-0.20261126152814-9d99df6c629e h1:ZplpBHqLmX5anffSWzAiBf562UKtaBaREksJG5dzgwc=
 github.com/0magnet/netscrape v0.0.1-0.20261126152814-9d99df6c629e/go.mod h1:9skAR27XIS70Nw2Oj5x6n020NiharLnJVvxP20roJ9M=
 github.com/0magnet/sh/v3 v3.13.2-0.20261024150911-145e01c63128 h1:ABhMGezW+gg1dkCEPIkykz+GZEHA8+/a7Lg6JosyBFQ=
