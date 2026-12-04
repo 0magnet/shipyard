@@ -4,12 +4,12 @@ github.com/0magnet/bottle v0.0.1-0.20261204021256-be1e37790308 h1:0I2N4xX7TOgo0/
 github.com/0magnet/bottle v0.0.1-0.20261204021256-be1e37790308/go.mod h1:02z8sWzqF3QH4SjMxnx5bnysFUqsw9CdUTtIj+CIxkw=
 github.com/0magnet/calvin v0.0.1-0.20261202204712-d5f13fc85265 h1:RXxUAh7bwcB9urCNrERZevqF/dv+voUsvpT2Mh0s400=
 github.com/0magnet/calvin v0.0.1-0.20261202204712-d5f13fc85265/go.mod h1:NgtFuv3PPjzAG9qwGYG3IkOlR0mWcJkGKFAzrRsIRKQ=
-github.com/0magnet/desk v0.0.3-0.20261204024412-0ab1f6e72050 h1:/7F192wYlP4cGktEcR8Kt9x83zqg6YCuXWsArySnFBo=
-github.com/0magnet/desk v0.0.3-0.20261204024412-0ab1f6e72050/go.mod h1:79D7AG6U8xqPBB0xgvP2FfuYUzsFp9nKlQ9Zn1V0zMQ=
+github.com/0magnet/desk v0.0.3-0.20261204061528-2e6c9992f936 h1:vddwz5NY6x9fM78m0LX0fewNA4P41wTx2T6Kx8Pi6MI=
+github.com/0magnet/desk v0.0.3-0.20261204061528-2e6c9992f936/go.mod h1:79D7AG6U8xqPBB0xgvP2FfuYUzsFp9nKlQ9Zn1V0zMQ=
 github.com/0magnet/netscrape v0.0.1-0.20261202205836-c7163fdaf4cd h1:Q1rqFyP53j8YeIvHTEeTs8vUsCFMB5XEOl9DqSGxUx4=
 github.com/0magnet/netscrape v0.0.1-0.20261202205836-c7163fdaf4cd/go.mod h1:VdYoDx7R/gKsTk+BniNycVWt4ZWlABHTP5JhkD1pYoM=
-github.com/0magnet/websh v0.0.1-0.20261204024156-b5605da3906a h1:fzIlegN7M0oSsHbjUDFl0yacfiQ3s4ebjBYpOlvHPFM=
-github.com/0magnet/websh v0.0.1-0.20261204024156-b5605da3906a/go.mod h1:qT3KtdTc7s9oSqUm9nPCZ7YR2NppLHR+xq1XX+62I5k=
+github.com/0magnet/websh v0.0.1-0.20261204025519-d2e7d2746ed4 h1:JyXYt/YU+3t0sZAZM+ul+rO3V5SMPWpjMYt4DV/Mk8k=
+github.com/0magnet/websh v0.0.1-0.20261204025519-d2e7d2746ed4/go.mod h1:qT3KtdTc7s9oSqUm9nPCZ7YR2NppLHR+xq1XX+62I5k=
 github.com/0magnet/winbox-go v0.0.1-0.20261202205908-4ad732ca8e93 h1:+73N80y9PtuQqt+8qYwmnKh7osCXGXY2e9ciTvhfxXM=
 github.com/0magnet/winbox-go v0.0.1-0.20261202205908-4ad732ca8e93/go.mod h1:s9Nehhn/H8DjKNCl/ObWSKO/NFv9MnT1Xb4ljkcdZF8=
 github.com/0magnet/xterm-go v0.0.1-0.20261203195939-e75915bb1d28 h1:2/+2U7KmqXYkOQGCTkd9YPIWnkCOUtfGBuT8F3YP3M8=
