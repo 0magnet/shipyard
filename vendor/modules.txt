@@ -10,14 +10,14 @@ github.com/0magnet/bottle/proc
 ## explicit; go 1.26.0
 github.com/0magnet/calvin
 github.com/0magnet/calvin/clihelp
-# github.com/0magnet/desk v0.0.3-0.20261205143724-55064eac5920
+# github.com/0magnet/desk v0.0.3-0.20261206143642-1e382c8ec70f
 ## explicit; go 1.26.6
 github.com/0magnet/desk
 github.com/0magnet/desk/dom
 # github.com/0magnet/netscrape v0.0.1-0.20261202205836-c7163fdaf4cd
 ## explicit; go 1.26.0
 github.com/0magnet/netscrape
-# github.com/0magnet/websh v0.0.1-0.20261205143449-6b89c1747989
+# github.com/0magnet/websh v0.0.1-0.20261205144234-3673f69c6ff5
 ## explicit; go 1.27.0
 github.com/0magnet/websh/progressive
 github.com/0magnet/websh/shell
