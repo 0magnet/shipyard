@@ -4,11 +4,11 @@ go 1.27.0
 
 require (
 	github.com/0magnet/afero v1.15.1-0.20261003211811-482680d00992
-	github.com/0magnet/calvin v0.0.1-0.20261202204712-d5f13fc85265
-	github.com/0magnet/desk v0.0.3-0.20261208165930-ca13d35b795d
-	github.com/0magnet/netscrape v0.0.1-0.20261202205836-c7163fdaf4cd
-	github.com/0magnet/websh v0.0.1-0.20261207172349-7e5bf4611c5a
-	github.com/0magnet/winbox-go v0.0.1-0.20261202205908-4ad732ca8e93
+	github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a
+	github.com/0magnet/desk v0.0.3-0.20261209191716-6028ce50f79b
+	github.com/0magnet/netscrape v0.0.1-0.20261209190723-44620afb0341
+	github.com/0magnet/websh v0.0.1-0.20261209191220-9558fdb86a16
+	github.com/0magnet/winbox-go v0.0.1-0.20261209190817-762628519ad4
 	github.com/spf13/cobra v1.10.2
 	mvdan.cc/sh/v3 v3.15.0
 )
@@ -26,10 +26,10 @@ require (
 	github.com/ivanpirog/coloredcobra v1.0.2-0.20261108023330-9f19e1d2ab67 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
-	github.com/mattn/go-runewidth v0.0.31 // indirect
+	github.com/mattn/go-runewidth v0.0.32 // indirect
 	github.com/spf13/pflag v1.1.0 // indirect
 	github.com/u-root/u-root v0.16.1-0.20261202061034-b65ce18830e6 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/term v0.48.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/term v0.49.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 )
