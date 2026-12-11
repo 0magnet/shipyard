@@ -10,14 +10,14 @@ github.com/0magnet/bottle/proc
 ## explicit; go 1.26.0
 github.com/0magnet/calvin
 github.com/0magnet/calvin/clihelp
-# github.com/0magnet/desk v0.0.3-0.20261210210926-8c9f06ce7878
+# github.com/0magnet/desk v0.0.3-0.20261211221523-168d7eb84575
 ## explicit; go 1.26.6
 github.com/0magnet/desk
 github.com/0magnet/desk/dom
 # github.com/0magnet/netscrape v0.0.1-0.20261209190723-44620afb0341
 ## explicit; go 1.26.0
 github.com/0magnet/netscrape
-# github.com/0magnet/websh v0.0.1-0.20261210210426-6ba74935ca4c
+# github.com/0magnet/websh v0.0.1-0.20261211221204-fb130dd51198
 ## explicit; go 1.27.0
 github.com/0magnet/websh/progressive
 github.com/0magnet/websh/shell
@@ -66,7 +66,7 @@ github.com/mattn/go-colorable
 # github.com/mattn/go-isatty v0.0.24
 ## explicit; go 1.20
 github.com/mattn/go-isatty
-# github.com/mattn/go-runewidth v0.0.32
+# github.com/mattn/go-runewidth v0.0.33
 ## explicit; go 1.23
 github.com/mattn/go-runewidth
 # github.com/spf13/cobra v1.10.2

@@ -4,12 +4,12 @@ github.com/0magnet/bottle v0.0.1-0.20261210171325-9462206cff50 h1:Pnd9wvZd8MhMwZ
 github.com/0magnet/bottle v0.0.1-0.20261210171325-9462206cff50/go.mod h1:02z8sWzqF3QH4SjMxnx5bnysFUqsw9CdUTtIj+CIxkw=
 github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a h1:PQqmLJhqdNtUoPmQIcGsBvRij8mCubbR5Y8CwVsgwG0=
 github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a/go.mod h1:14giSX+Gl0QaGAFGuYXOP4OUufbXkW9CDmZdhKei4rI=
-github.com/0magnet/desk v0.0.3-0.20261210210926-8c9f06ce7878 h1:xGYlD6SNfu/19oWVwJdauuKOjV0nsHUGv4zrrC+SJr4=
-github.com/0magnet/desk v0.0.3-0.20261210210926-8c9f06ce7878/go.mod h1:79D7AG6U8xqPBB0xgvP2FfuYUzsFp9nKlQ9Zn1V0zMQ=
+github.com/0magnet/desk v0.0.3-0.20261211221523-168d7eb84575 h1:QfxDULC2ix2aWqBQhI+WXr/L0fpkyVkzRtmWxsfqhJU=
+github.com/0magnet/desk v0.0.3-0.20261211221523-168d7eb84575/go.mod h1:79D7AG6U8xqPBB0xgvP2FfuYUzsFp9nKlQ9Zn1V0zMQ=
 github.com/0magnet/netscrape v0.0.1-0.20261209190723-44620afb0341 h1:vfWSL4RjzIuS3gokbrdkzPx6pQzGFUD50yDWiI27Iow=
 github.com/0magnet/netscrape v0.0.1-0.20261209190723-44620afb0341/go.mod h1:4hV9plukVMYRYGRM4FDI6HUkVI7x3v9F2SFQo7mUIBI=
-github.com/0magnet/websh v0.0.1-0.20261210210426-6ba74935ca4c h1:Aj6kB69T4eLOFgPaqFY3aQbsmUui52IfBROdn3iNGi0=
-github.com/0magnet/websh v0.0.1-0.20261210210426-6ba74935ca4c/go.mod h1:R0DQ9YKYW2MIfar04NT2HGLl3rfIrnsjsGJ+sSAJNcs=
+github.com/0magnet/websh v0.0.1-0.20261211221204-fb130dd51198 h1:eMtqFaFr0+xC9XnsxTjOnM+D1kP+IJ7RGfvyquEYDPY=
+github.com/0magnet/websh v0.0.1-0.20261211221204-fb130dd51198/go.mod h1:YDutBnIRg314QIjL6BYUuKXUsNUAQMPNVHeEAjjvf9E=
 github.com/0magnet/winbox-go v0.0.1-0.20261209190905-4d4320174f0a h1:NqDekYSGbP8svrGOSKjvH24dk9cDYn9MLfDMCpy5Qww=
 github.com/0magnet/winbox-go v0.0.1-0.20261209190905-4d4320174f0a/go.mod h1:uS344BNX1O+Q584I39btush42PpbwgKrP2NA/yfUX3A=
 github.com/0magnet/xterm-go v0.0.1-0.20261204230106-4893855c23a6 h1:/HRVqpxGFzvPRI1PDMejDrNqM3a98hJYAAzH8gsIwpg=
@@ -51,8 +51,8 @@ github.com/mattn/go-isatty v0.0.16/go.mod h1:kYGgaQfpe5nmfYZH+SKPsOc2e4SrIfOl2e/
 github.com/mattn/go-isatty v0.0.20/go.mod h1:W+V8PltTTMOvKvAeJH7IuucS94S2C6jfK/D7dTCTo3Y=
 github.com/mattn/go-isatty v0.0.24 h1:tGZZoVgT/KiqK1c8ocVLeDS8BSWMRd47J3Lbz7vsReI=
 github.com/mattn/go-isatty v0.0.24/go.mod h1:nMCL3Zebbrt45jsMDgnfIwz6ydEQApk5oEI3HqDio6A=
-github.com/mattn/go-runewidth v0.0.32 h1:XhunA6X105p/c6gzXzsbU6gsD2JWNKu34HAxc+BBZVY=
-github.com/mattn/go-runewidth v0.0.32/go.mod h1:3qAiGCV4Koz/yuveO58qUefmUTRm8r0IGEXZ9jeHp/8=
+github.com/mattn/go-runewidth v0.0.33 h1:BoxdQzNnvDw9D2HeR+cOAY/d+SsyN7kVARRr/D40ftM=
+github.com/mattn/go-runewidth v0.0.33/go.mod h1:3qAiGCV4Koz/yuveO58qUefmUTRm8r0IGEXZ9jeHp/8=
 github.com/rogpeppe/go-internal v1.16.0 h1:O9DK+vNMDVGLr2BeZqmpLeMjiMNkuXfcqntWbZV6S5g=
 github.com/rogpeppe/go-internal v1.16.0/go.mod h1:DrUVZyrJU+txYW5/1kwtXQSMFio52ZOxX7yM1VHvnxs=
 github.com/russross/blackfriday/v2 v2.1.0/go.mod h1:+Rmxgy9KzJVeS9/2gXHxylqXiyQDYRxCVz55jmeOWTM=
