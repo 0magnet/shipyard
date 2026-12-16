@@ -3,28 +3,28 @@
 github.com/0magnet/afero
 github.com/0magnet/afero/internal/common
 github.com/0magnet/afero/mem
-# github.com/0magnet/bottle v0.0.1-0.20261210171325-9462206cff50
+# github.com/0magnet/bottle v0.0.1-0.20261215212404-2f365bc61770
 ## explicit; go 1.24
 github.com/0magnet/bottle/proc
 # github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a
 ## explicit; go 1.26.0
 github.com/0magnet/calvin
 github.com/0magnet/calvin/clihelp
-# github.com/0magnet/desk v0.0.3-0.20261214230256-6ab6c3622d8a
+# github.com/0magnet/desk v0.0.3-0.20261216013104-5f5da2e5cdf4
 ## explicit; go 1.26.6
 github.com/0magnet/desk
 github.com/0magnet/desk/dom
 # github.com/0magnet/netscrape v0.0.1-0.20261209190723-44620afb0341
 ## explicit; go 1.26.0
 github.com/0magnet/netscrape
-# github.com/0magnet/websh v0.0.1-0.20261214225938-a0cac2c52995
+# github.com/0magnet/websh v0.0.1-0.20261216012648-66368c7fc3bf
 ## explicit; go 1.27.0
 github.com/0magnet/websh/progressive
 github.com/0magnet/websh/shell
 github.com/0magnet/websh/shell/sed
 github.com/0magnet/websh/web
 github.com/0magnet/websh/widget
-# github.com/0magnet/winbox-go v0.0.1-0.20261214225638-9c95b10f1c59
+# github.com/0magnet/winbox-go v0.0.1-0.20261216012342-f688cfcae4d1
 ## explicit; go 1.26.0
 github.com/0magnet/winbox-go
 github.com/0magnet/winbox-go/wm
@@ -52,7 +52,7 @@ github.com/fatih/color
 # github.com/inconshreveable/mousetrap v1.1.0
 ## explicit; go 1.18
 github.com/inconshreveable/mousetrap
-# github.com/itchyny/gojq v0.12.20
+# github.com/itchyny/gojq v0.12.21
 ## explicit; go 1.24.0
 github.com/itchyny/gojq
 # github.com/itchyny/timefmt-go v0.1.9
