@@ -5,10 +5,10 @@ go 1.27.0
 require (
 	github.com/0magnet/afero v1.15.1-0.20261003211811-482680d00992
 	github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a
-	github.com/0magnet/desk v0.0.3-0.20261219105931-58e8feb62419
+	github.com/0magnet/desk v0.0.3-0.20261220110343-47cef23404a5
 	github.com/0magnet/netscrape v0.0.1-0.20261209190723-44620afb0341
-	github.com/0magnet/websh v0.0.1-0.20261219105729-bf21445980a2
-	github.com/0magnet/winbox-go v0.0.1-0.20261219105444-92ceb461527b
+	github.com/0magnet/websh v0.0.1-0.20261220110126-2a0faf16a21c
+	github.com/0magnet/winbox-go v0.0.1-0.20261220105825-0c41a09911c2
 	github.com/spf13/cobra v1.10.2
 	mvdan.cc/sh/v3 v3.15.0
 )
