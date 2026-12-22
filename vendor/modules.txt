@@ -10,25 +10,25 @@ github.com/0magnet/bottle/proc
 ## explicit; go 1.26.0
 github.com/0magnet/calvin
 github.com/0magnet/calvin/clihelp
-# github.com/0magnet/desk v0.0.3-0.20261221131939-008a494c2359
+# github.com/0magnet/desk v0.0.3-0.20261222130120-6d68531080e2
 ## explicit; go 1.26.6
 github.com/0magnet/desk
 github.com/0magnet/desk/dom
 # github.com/0magnet/netscrape v0.0.1-0.20261209190723-44620afb0341
 ## explicit; go 1.26.0
 github.com/0magnet/netscrape
-# github.com/0magnet/websh v0.0.1-0.20261221131710-d912aa53ccca
+# github.com/0magnet/websh v0.0.1-0.20261222125439-3aa065b74dd6
 ## explicit; go 1.27.0
 github.com/0magnet/websh/progressive
 github.com/0magnet/websh/shell
 github.com/0magnet/websh/shell/sed
 github.com/0magnet/websh/web
 github.com/0magnet/websh/widget
-# github.com/0magnet/winbox-go v0.0.1-0.20261221131509-2b2d039446c3
+# github.com/0magnet/winbox-go v0.0.1-0.20261222125218-464c8dbe061c
 ## explicit; go 1.26.0
 github.com/0magnet/winbox-go
 github.com/0magnet/winbox-go/wm
-# github.com/0magnet/xterm-go v0.0.1-0.20261204230106-4893855c23a6
+# github.com/0magnet/xterm-go v0.0.1-0.20261222043803-6fa4fe1f35f3
 ## explicit; go 1.24
 github.com/0magnet/xterm-go
 github.com/0magnet/xterm-go/vt
@@ -67,7 +67,7 @@ github.com/mattn/go-colorable
 # github.com/mattn/go-isatty v0.0.24
 ## explicit; go 1.20
 github.com/mattn/go-isatty
-# github.com/mattn/go-runewidth v0.0.33
+# github.com/mattn/go-runewidth v0.0.34
 ## explicit; go 1.23
 github.com/mattn/go-runewidth
 # github.com/spf13/cobra v1.10.2
