@@ -10,24 +10,24 @@ github.com/0magnet/bottle/proc
 ## explicit; go 1.26.0
 github.com/0magnet/calvin
 github.com/0magnet/calvin/clihelp
-# github.com/0magnet/desk v0.0.3-0.20261228144447-fdca748a8f27
+# github.com/0magnet/desk v0.0.3-0.20261229135815-d8d564e41350
 ## explicit; go 1.26.6
 github.com/0magnet/desk
 github.com/0magnet/desk/dom
-# github.com/0magnet/netscrape v0.0.1-0.20261209190723-44620afb0341
+# github.com/0magnet/netscrape v0.0.1-0.20261229033946-5b96385d6458
 ## explicit; go 1.26.0
 github.com/0magnet/netscrape
 # github.com/0magnet/u-root v0.16.1-0.20261223200536-a9545dcd90f3
 ## explicit; go 1.27.0
 github.com/0magnet/u-root/pkg/ls
-# github.com/0magnet/websh v0.0.1-0.20261228144129-e4183c19a239
+# github.com/0magnet/websh v0.0.1-0.20261229134735-3a0ecc43f824
 ## explicit; go 1.27.0
 github.com/0magnet/websh/progressive
 github.com/0magnet/websh/shell
 github.com/0magnet/websh/shell/sed
 github.com/0magnet/websh/web
 github.com/0magnet/websh/widget
-# github.com/0magnet/winbox-go v0.0.1-0.20261228143456-ed2b73b421cc
+# github.com/0magnet/winbox-go v0.0.1-0.20261229134504-47874856f67e
 ## explicit; go 1.26.0
 github.com/0magnet/winbox-go
 github.com/0magnet/winbox-go/wm
