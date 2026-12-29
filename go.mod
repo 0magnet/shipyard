@@ -7,7 +7,7 @@ require (
 	github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a
 	github.com/0magnet/desk v0.0.3-0.20261228144447-fdca748a8f27
 	github.com/0magnet/netscrape v0.0.1-0.20261209190723-44620afb0341
-	github.com/0magnet/websh v0.0.1-0.20261228143718-e8b47a23b5c3
+	github.com/0magnet/websh v0.0.1-0.20261228144129-e4183c19a239
 	github.com/0magnet/winbox-go v0.0.1-0.20261228143456-ed2b73b421cc
 	github.com/spf13/cobra v1.10.2
 	mvdan.cc/sh/v3 v3.15.0
